@@ -1,0 +1,4 @@
+## Don't Commit input files
+*.txt
+*input*
+
