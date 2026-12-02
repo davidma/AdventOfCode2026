@@ -15,16 +15,16 @@ for line in file:
     ## before we process the move set, we re-arrange it to maximise distance travelled
     ## Since we start at R, this just means do all the R moves first, then the V, then the B, etc...
 
+    ## first, get a count of each of the letters in the input
     counts = {'r':0, 'o':0, 'y':0, 'g':0, 'b':0, 'v':0}
 
-    ## get a count of each of the letters in the input
     for c in moves:
-        counts[c] = counts[c] + 1
+        counts[c] += 1 
 
-    ## make a new input in the preferred order, using the same counts
-    new_moves = 'r'*counts['r'] + 'v'*counts['v'] + 'b'*counts['b'] + 'g'*counts['g'] + 'y'*counts['y'] +  'o'*counts['o']
+    ## now make a new input in the preferred order, using the same counts
+    new_moves = ''.join(c * counts[c] for c in 'rvbgyo')
 
-    ## Now the rest is the same as part1...
+    ## then the rest is the same as part1...
 
     result = 0
 
