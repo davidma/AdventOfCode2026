@@ -25,12 +25,10 @@ for line in file:
     for m in moves:
         next_pos = tape[m]
 
-        # is next_pos between curr_pos and end of tape?
-        if next_pos > curr_pos:
-            result += next_pos - curr_pos
-        # or does it wrap around to next loop?
-        else:
-            result += (6 - curr_pos) + next_pos
+        ## Math to calc steps, handling wrapping around the end of the set of 6
+        result += (next_pos - curr_pos - 1) % 6 + 1
+
+        ## next_pos - curr_pos 
 
         # Dont forget to update the pointer
         curr_pos = next_pos
