@@ -9,7 +9,7 @@ As requested, none of the puzzle inputs, or sample inputs are included - I norma
 **Progress on Puzzles**
 
 - Day1:  All good, no issues.
-- Day2:  TODO
+- Day2:  All good, no issues.
 - Day3:  TODO
 - Day4:  TODO
 - Day5:  TODO
