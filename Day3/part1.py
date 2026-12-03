@@ -88,7 +88,7 @@ result = 0
 fullgrid = populate_grid('input.txt')
 
 ## Walk the grid, find all # markers
-trees = list(get_all_locations(fullgrid,'#'))
+trees = set(get_all_locations(fullgrid,'#'))
 
 ## Check for squares, taking each tree as top left...
 for x,y in trees:

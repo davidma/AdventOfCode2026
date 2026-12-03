@@ -75,7 +75,7 @@ def num_squares(ci,cj,points):
         
         ## is it a potential bottom right? 
         ## (we only care about the lower right quadrant from this point)
-        
+
         if (i >= ci and j > cj):
 
             ## Work out the x and y deltas
@@ -94,7 +94,7 @@ result = 0
 fullgrid = populate_grid('input.txt')
 
 ## Walk the grid, find all # markers
-trees = list(get_all_locations(fullgrid,'#'))
+trees = set(get_all_locations(fullgrid,'#'))
 
 ## Check for squares, taking each tree as top left...
 for x,y in trees:
