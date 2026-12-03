@@ -10,7 +10,7 @@ As requested, none of the puzzle inputs, or sample inputs are included - I norma
 
 - Day1:  All good, no issues.
 - Day2:  All good, no issues.
-- Day3:  TODO
+- Day3:  All good for part one, part two took a bit longer (my initial maths was way too complex)
 - Day4:  TODO
 - Day5:  TODO
 - Day6:  TODO
