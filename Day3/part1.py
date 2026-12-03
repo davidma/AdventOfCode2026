@@ -28,34 +28,6 @@ def populate_grid(file,dtype=''):
 
     return grid_ds
 
-##  Gets the height of a grid 
-def get_height (grid_ds):
-    return len(grid_ds)
-
-## gets the width of a grid
-def get_width(grid_ds):
-    return len(grid_ds[0])
-
-## returns a list of tuples, every node in the grid
-def get_all_nodes(grid_ds):
-    for x,row in enumerate(grid_ds):
-        for y,val in enumerate(row):
-               yield (x,y) 
-
-## checks if a point (x,y) is outside the bounds of a grid
-def out_of_bounds(x,y,grid_ds):
-    if (0 <= x < get_width(grid_ds)) and (0 <= y < get_height(grid_ds)):
-        return False
-    else:
-        return True
-
-## Draw the current state of a grid - useful for debugging
-def print_grid(grid_ds):
-    for row in grid_ds:
-        for val in row:
-            print(str(val),end='')
-        print()
-
 ## returns a list of tuples, every node in the grid that matches a given symbol
 def get_all_locations(grid_ds,symbol_to_find):
     for x,row in enumerate(grid_ds):

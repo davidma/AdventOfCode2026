@@ -28,34 +28,6 @@ def populate_grid(file,dtype=''):
 
     return grid_ds
 
-##  Gets the height of a grid 
-def get_height (grid_ds):
-    return len(grid_ds)
-
-## gets the width of a grid
-def get_width(grid_ds):
-    return len(grid_ds[0])
-
-## returns a list of tuples, every node in the grid
-def get_all_nodes(grid_ds):
-    for x,row in enumerate(grid_ds):
-        for y,val in enumerate(row):
-               yield (x,y) 
-
-## checks if a point (x,y) is outside the bounds of a grid
-def out_of_bounds(x,y,grid_ds):
-    if (0 <= x < get_width(grid_ds)) and (0 <= y < get_height(grid_ds)):
-        return False
-    else:
-        return True
-
-## Draw the current state of a grid - useful for debugging
-def print_grid(grid_ds):
-    for row in grid_ds:
-        for val in row:
-            print(str(val),end='')
-        print()
-
 ## returns a list of tuples, every node in the grid that matches a given symbol
 def get_all_locations(grid_ds,symbol_to_find):
     for x,row in enumerate(grid_ds):
@@ -65,7 +37,7 @@ def get_all_locations(grid_ds,symbol_to_find):
 
 ##==============================================================================
 
-## Checks if a location is the upper left corner of any square, from size 1 to n
+## Checks if a location is the "top left" corner of any square
 ## Returns the number of squares found - allows rotated squares
 def num_squares(ci,cj,points):
 
@@ -73,17 +45,16 @@ def num_squares(ci,cj,points):
 
     for i,j in points:
         
-        ## is it a potential bottom right? 
-        ## (we only care about the lower right quadrant from this point)
-
+        ## is this "top right" corner of a potential square? 
         if (i >= ci and j > cj):
 
-            ## Work out the x and y deltas
+            ## Work out the x and y deltas 
             dx = ci - i
             dy = cj - j 
 
             ## check if the other expected corners exist 
-            if (i + dy,j - dx) in points and (ci + dy,cj - dx) in points:
+            ## (dy, -dx) is the vector rotated 90deg clockwise
+            if (i+dy,j-dx) in points and (ci+dy,cj-dx) in points:
                     num_found += 1
 
     return num_found
