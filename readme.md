@@ -11,7 +11,7 @@ As requested, none of the puzzle inputs, or sample inputs are included - I norma
 - Day1:  All good, no issues.
 - Day2:  All good, no issues.
 - Day3:  All good for part one, part two took a bit longer (my initial maths was way too complex)
-- Day4:  TODO
+- Day4:  Once I boned up on list slicing, this was fine - I had the right idea in my head, just didnt know how to python it. Part 2 was trivial.
 - Day5:  TODO
 - Day6:  TODO
 - Day7:  TODO
