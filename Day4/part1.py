@@ -16,7 +16,7 @@ for line in file:
 
     ## Ok, this broke my brain for a while, but its actually not too bad - just hard to visualise
     ##
-    ## We want treak the line into loads of pieces of increasing size N, and see if all the pieces are "equivalent"
+    ## We want to break the line into loads of pieces of increasing size N, and see if all the pieces are "equivalent"
     ## (? is a wildcard that can match any character)
     ##
     ## We can do this by getting sets of every Nth character (which naturally removes dupes - sets cant have them) 

@@ -17,13 +17,14 @@ for line in file:
 
 ## Ok, this broke my brain for a while, but its actually not too bad - just hard to visualise
 ##
-## We want treak the line into loads of pieces of increasing size N, and see if all the pieces are "equivalent"
+## We want to break the line into loads of pieces of increasing size N, and see if all the pieces are "equivalent"
 ## (? is a wildcard that can match any character)
 ##
 ## We can do this by getting sets of every Nth character (which naturally removes dupes - sets cant have them) 
 ## If the size of the set when we discard '?' is 0 or 1, then all the characters in the set were the same (or all '?')
 ## If the size is greater than 1, then theres more than one distinct character, so they are not equivalent - give up, move on to next N
 ## If all the sets for this value of N are equivalent, we have found the min value for N
+
 
 for n in range(1,len(full_line)+1):
 
