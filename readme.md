@@ -20,3 +20,7 @@ As requested, none of the puzzle inputs, or sample inputs are included - I norma
 - Day10: TODO
 - Day11: TODO
 - Day12: TODO
+
+**AI** 
+
+Not using Claude to solve the puzzles, but I do ask it to help me the same way I would have googled for python language stuff in the past - e.g. how to work with dicts, how does a list slice work, sets versus lists, etc... I'm not a huge python guy. Some days also have Claudes effort at improving/solving the puzzle, to see what it would do differently - I find that an educational experience.
