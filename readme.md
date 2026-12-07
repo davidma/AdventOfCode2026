@@ -14,7 +14,7 @@ As requested, none of the puzzle inputs, or sample inputs are included - I norma
 - Day4:  Once I boned up on list slicing, this was fine - I had the right idea in my head, just didnt know how to python it. Part 2 was trivial.
 - Day5:  TODO
 - Day6:  TODO
-- Day7:  TODO
+- Day7:  Part 1 was easy, part two... not so much. Needed a lot of googling and clauding to remind myself how to solve these systems of equations
 - Day8:  TODO
 - Day9:  TODO
 - Day10: TODO
