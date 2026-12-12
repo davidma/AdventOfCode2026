@@ -8,11 +8,13 @@ As requested, none of the puzzle inputs, or sample inputs are included - I norma
 
 **Progress on Puzzles**
 
+*[Got extremly side-tracked with work this year, the runup to xmas change freeze, combined with the patching-armageddon played havoc with my puzzle solving time - boourns!!]*
+
 - Day1:  All good, no issues.
 - Day2:  All good, no issues.
 - Day3:  All good for part one, part two took a bit longer (my initial maths was way too complex)
 - Day4:  Once I boned up on list slicing, this was fine - I had the right idea in my head, just didnt know how to python it. Part 2 was trivial.
-- Day5:  TODO
+- Day5:  Part one was ok, just needed to sort out combimantions/permutations/products in my head. Part two is just BFS with button presses.
 - Day6:  TODO
 - Day7:  Part 1 was easy, part two... not so much. Needed a lot of googling and clauding to remind myself how to solve these systems of equations
 - Day8:  TODO
