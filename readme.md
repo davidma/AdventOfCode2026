@@ -17,7 +17,7 @@ As requested, none of the puzzle inputs, or sample inputs are included - I norma
 - Day5:  Part one was ok, just needed to sort out combimantions/permutations/products in my head. Part two is just BFS with button presses.
 - Day6:  All good - needed guidance on part 2, on the linear equations approach to making a temp coordinate system
 - Day7:  Part 1 was easy, part two... not so much. Needed a lot of googling and clauding to remind myself how to solve these systems of equations
-- Day8:  TODO
+- Day8:  Part 1 was easy (after I got over the off by 1 string manipulation errors). Had to read solutions to part 2, and then do the math/code
 - Day9:  TODO
 - Day10: TODO
 - Day11: TODO
