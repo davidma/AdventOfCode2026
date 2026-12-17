@@ -18,7 +18,7 @@ As requested, none of the puzzle inputs, or sample inputs are included - I norma
 - Day6:  All good - needed guidance on part 2, on the linear equations approach to making a temp coordinate system
 - Day7:  Part 1 was easy, part two... not so much. Needed a lot of googling and clauding to remind myself how to solve these systems of equations
 - Day8:  Part 1 was easy (after I got over the off by 1 string manipulation errors). Had to read solutions to part 2, and then do the math/code
-- Day9:  TODO
+- Day9:  Part 1 was ok, but part 2 needed a lot of help - especially with the remove_small_loops function to stop us getting stuck
 - Day10: TODO
 - Day11: TODO
 - Day12: TODO
