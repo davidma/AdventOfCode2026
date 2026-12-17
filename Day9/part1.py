@@ -140,6 +140,11 @@ def calc_print_cost(grid_ds):
     
     return total
 
+
+##==============================================================================
+## Main code starts here...
+##==============================================================================
+
 result = 0
 
 ## Load the data into an array of arrays
